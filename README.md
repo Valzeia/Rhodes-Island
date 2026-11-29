@@ -1,3 +1,3 @@
 # Rhodes-Island
 
-README not complete yet.
+Open the "Releases" and Download the .exe file, then open it on your computer! Enjoy!
