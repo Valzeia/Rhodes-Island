@@ -1,5 +1,0 @@
-C:\Users\ValzeiaFox\Downloads\EP4-1 Adventure Game.exe
-C:\Users\ValzeiaFox\Downloads\EP4-1 Adventure Game.dll
-C:\Users\ValzeiaFox\Downloads\EP4-1 Adventure Game.deps.json
-C:\Users\ValzeiaFox\Downloads\EP4-1 Adventure Game.runtimeconfig.json
-C:\Users\ValzeiaFox\Downloads\EP4-1 Adventure Game.pdb
